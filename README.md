@@ -106,7 +106,7 @@ These are the core concept hubs that organize the entire AI field:
 - [RNNs](docs/ml-to-dl/06-recurrent-reural-networks.md)
 - [Transformer — From Self-Attention to Modern LLM Architectures](docs/ml-to-dl/07-transformer-architecture-overview.md)
 - [Generative Modeling](docs/ml-to-dl/08-generative-model-overview.md)
-- VAE (Coming Soon)
+- [VAE](docs/ml-to-dl/09-variational-autoencoder-vae-course.md)
 - Diffusion Models (Coming Soon)
 
 ---
