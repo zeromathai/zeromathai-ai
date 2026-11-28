@@ -88,18 +88,19 @@ Probabilistic encoding and KL regularization encourage a latent space suitable f
 
 ## 📚 Table of Contents
 
-- 1. Encoder Decoder Autoencoder
-- 2. Variational Inference Approximate Posterior
-- 3. Elbo Variational Optimization
-- 4. Generative Latent Variable Models
-- 5. Vae Probabilistic Generation
-- 6. Output Distribution Decoder Design
-- 7. Vae Architecture Training Generation
-- 8. Vae Objective Reparameterization
-- 9. Vae Limitations Variants
+1. [Encoder Decoder Autoencoder](#section-1)
+2. [Variational Inference Approximate Posterior](#section-2)
+3. [Elbo Variational Optimization](#section-3)
+4. [Generative Latent Variable Models](#section-4)
+5. [Vae Probabilistic Generation](#section-5)
+6. [Output Distribution Decoder Design](#section-6)
+7. [Vae Architecture Training Generation](#section-7)
+8. [Vae Objective Reparameterization](#section-8)
+9. [Vae Limitations Variants](#section-9)
 
 ---
 
+<a id="section-1"></a>
 ## 1. Encoder Decoder Autoencoder
 
 ### Encoder–Decoder Architecture and Autoencoders
@@ -404,6 +405,7 @@ The essential distinction is that reconstruction-based feature learning provides
 
 ---
 
+<a id="section-2"></a>
 ## 2. Variational Inference Approximate Posterior
 
 ### Variational Inference and the Approximate Posterior
@@ -637,6 +639,7 @@ The effectiveness of this approximation depends on both the representational cap
 
 ---
 
+<a id="section-3"></a>
 ## 3. Elbo Variational Optimization
 
 ### ELBO: Variational Optimization
@@ -979,6 +982,7 @@ ELBO thus provides a mathematically grounded objective that connects posterior a
 
 ---
 
+<a id="section-4"></a>
 ## 4. Generative Latent Variable Models
 
 ### Generative Latent Variable Models
@@ -1277,6 +1281,7 @@ The prior provides a mechanism for selecting latent variables, the decoder model
 
 ---
 
+<a id="section-5"></a>
 ## 5. Vae Probabilistic Generation
 
 ### VAE Probabilistic Generation
@@ -1746,6 +1751,7 @@ VAE probabilistic generation is therefore not simply the process of decoding ran
 
 ---
 
+<a id="section-6"></a>
 ## 6. Output Distribution Decoder Design
 
 ### Output Distribution and Decoder Design
@@ -2076,6 +2082,7 @@ These design decisions jointly determine the validity and diversity of generated
 
 ---
 
+<a id="section-7"></a>
 ## 7. Vae Architecture Training Generation
 
 ### VAE Architecture, Training, and Generation
@@ -2360,6 +2367,7 @@ The central architectural principle of a VAE is the integration of probabilistic
 
 ---
 
+<a id="section-8"></a>
 ## 8. Vae Objective Reparameterization
 
 ### VAE Objective and the Reparameterization Trick
@@ -3160,6 +3168,7 @@ Together, these mechanisms allow the encoder and decoder to learn representation
 
 ---
 
+<a id="section-9"></a>
 ## 9. Vae Limitations Variants
 
 ### VAE Limitations and Architectural Variants
